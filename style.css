@@ -22,8 +22,11 @@ h1 {
     text-align: center;
 }
 nav {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
     border: 2px solid rgb(0, 255, 0);
-    padding: 20px;
+    padding: 10px;
 }
 main {
     display: flex;
